@@ -1,2 +1,2 @@
-PCST stands for Probablity Capabilitiy Scheduling Theory
+PCST stands for Probablity Computational Scheduling Theory
 27th November 2026
